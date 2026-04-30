@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>About – Ty Elite Performance</title>
+<style>
+body {
+  background-color: #111;
+  font-family: Arial, sans-serif;
+}
+
+#container {
+  background-color: #ffffff;
+  width: 1000px;
+  margin: 0px auto 0px auto;
+}
+
+header {
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  min-height: 140px;
+}
+
+header img.logo {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+header .site-name {
+  color: #ffffff;
+  font-size: 58px;
+  font-weight: 900;
+  font-style: italic;
+  font-family: Impact, 'Arial Narrow', Arial, sans-serif;
+  -webkit-text-stroke: 2px #444;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.6);
+  margin-left: 22px;
+  line-height: 1;
+}
+
+nav {
+  background-color: #2563c4;
+  text-align: center;
+}
+
+nav a {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #2563c4;
+}
+
+.button {
+  background-color: #ffffff;
+  display: inline-block;
+  padding: 5px 20px 5px 20px;
+  border: 2px solid #1a4fa0;
+  margin: 4px 30px;
+}
+
+.button:hover {
+  background-color: #dce8fb;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  font-size: 24px;
+  font-family: Georgia, serif;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+section {
+  padding: 10px;
+}
+
+section img {
+  float: left;
+  padding: 10px;
+}
+
+section p {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #222;
+  margin-bottom: 14px;
+}
+
+footer {
+  background-color: #2563c4;
+  padding: 14px;
+  clear: both;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div id="container">
+
+  <header>
+    <img class="logo" src="splat.png" alt="Ty Elite Performance Logo">
+    <span class="site-name">Ty Elite Performance</span>
+  </header>
+
+  <nav>
+    <a href="index.html"><div class="button">Home</div></a>
+    <a href="about.html"><div class="button">About</div></a>
+    <a href="gallery.html"><div class="button">Gallery</div></a>
+    <a href="contact.html"><div class="button">Contact</div></a>
+  </nav>
+
+  <section>
+    <h2>My Journey: Resilient and Determined</h2>
+    <img src="media/IMG_2261.jpg" width="220" alt="Tymaine Smith">
+
+    <p>I am a young college student-athlete whose journey has been shaped by discipline, resilience, and a strong sense of purpose. Growing up, I developed a passion for sports at an early age, but my childhood was not without its challenges. Being raised by both my mom and dad came with struggles that helped shape who I am today. There were times when things at home weren't always easy—moments of tension, disagreements, and pressure that made growing up feel complicated. As a young kid, I often had to learn how to navigate those situations on my own, finding ways to stay focused and grounded even when life around me felt uncertain. Instead of letting those experiences hold me back, I used them as motivation. Sports became my outlet, a place where I could clear my mind, express myself, and find peace.</p>
+
+    <p>As I got older, balancing school and athletics while dealing with personal challenges taught me responsibility at a young age. I had to mature quickly, learning how to manage my emotions, stay disciplined, and keep pushing forward regardless of what I was facing off the field. In high school, I became more focused on my goals, realizing that my future depended on how hard I was willing to work. There were setbacks—both academically and athletically—but each obstacle helped me grow stronger and more determined. I learned that adversity wasn't something to fear, but something to overcome.</p>
+
+    <p>Now in college, I carry those lessons with me every day. Competing at a higher level while continuing my education has pushed me to become the best version of myself. Being a student-athlete has helped me grow not only physically, but mentally and emotionally as well. I understand the value of perseverance, teamwork, and leadership, because I've lived through moments that tested all three. Every early morning workout, every long practice, and every late night of studying reflects the journey I've been on. My past has given me strength, my present is building my character, and my future is driven by my determination to succeed. I am still writing my story, but I know that everything I've been through—both the struggles and the successes—has prepared me to keep moving forward and make something meaningful out of my life.</p>
+  </section>
+
+  <footer>
+    <center>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact</a>
+    </center>
+  </footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.button').forEach(function(btn) {
+  btn.addEventListener('mouseover', function() {
+    this.style.backgroundColor = '#dce8fb';
+  });
+  btn.addEventListener('mouseout', function() {
+    this.style.backgroundColor = '#ffffff';
+  });
+});
+</script>
+</body>
+</html>
